@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Instagram Clone - Bootstrap Ödevi</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+  <!-- Kendi CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ✅ NAVBAR -->
+  <nav class="navbar fixed-top navbar-light bg-white shadow-sm" style="height:54px;">
+    <div class="container-fluid d-flex justify-content-between align-items-center">
+
+      <!-- Sol Logo -->
+      <div class="logo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png"
+             alt="Logo" width="30" height="30">
+      </div>
+
+      <!-- Arama Kutusu -->
+      <div class="search d-flex ms-5">
+        <input class="form-control" type="text" placeholder="Ara">
+      </div>
+
+      <!-- Menü -->
+      <div class="menu d-none d-lg-block ms-5 mt-2">
+        <i class="fas fa-home me-3"></i>
+        <i class="far fa-paper-plane me-3"></i>
+        <i class="far fa-plus-square me-3"></i>
+        <i class="far fa-compass me-3"></i>
+        <i class="far fa-heart"></i>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ✅ ANA İÇERİK -->
+  <div class="container-fluid mt-5 pt-4">
+    <div class="row justify-content-center">
+
+      <!-- Orta Alan -->
+      <div class="col-12 col-md-6 offset-md-3 mt-2 middlearea">
+
+        <!-- Hikayeler -->
+        <div class="d-flex justify-content-around mb-3">
+          <div class="story d-flex flex-column align-items-center">
+            <img src="https://i.pravatar.cc/60?img=1" class="rounded-circle" alt="story">
+            <small>ahmet</small>
+          </div>
+          <div class="story d-flex flex-column align-items-center">
+            <img src="https://i.pravatar.cc/60?img=2" class="rounded-circle" alt="story">
+            <small>ayşe</small>
+          </div>
+          <div class="story d-flex flex-column align-items-center">
+            <img src="https://i.pravatar.cc/60?img=3" class="rounded-circle" alt="story">
+            <small>mehmet</small>
+          </div>
+        </div>
+
+        <!-- Gönderi -->
+        <div class="card mb-4">
+          <div class="card-header bg-white">
+            <strong>ahmet</strong>
+            <i class="fas fa-ellipsis-h float-end"></i>
+          </div>
+
+          <img src="https://picsum.photos/600/400" class="card-img-top" alt="post">
+
+          <div class="card-body actions border-0">
+            <i class="far fa-heart me-3"></i>
+            <i class="far fa-comment me-3"></i>
+            <i class="far fa-paper-plane"></i>
+            <i class="far fa-bookmark float-end me-5"></i>
+          </div>
+
+          <div class="card-footer bg-white text-end">
+            <small class="comment-share">Yorum Paylaş</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sağ Panel -->
+      <div class="col-md-3 stickysidebar rightpanel">
+        <div class="p-3">
+          <div class="d-flex justify-content-between align-items-center mb-2">
+            <strong>Önerilenler</strong>
+            <a href="#" class="text-end">Tümünü Gör</a>
+          </div>
+          <hr>
+          <div class="d-flex justify-content-between mb-2">
+            <span>user1</span>
+            <a href="#">Takip Et</a>
+          </div>
+          <div class="d-flex justify-content-between mb-2">
+            <span>user2</span>
+            <a href="#">Takip Et</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

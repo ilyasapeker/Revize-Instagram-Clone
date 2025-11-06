@@ -1,0 +1,96 @@
+
+body {
+  background-color: #fafafa; 
+  padding-top: 70px; 
+}
+
+
+.navbar {
+  height: 54px;
+  background-color: #fff;
+}
+
+.logo {
+  margin-left: 192px;
+}
+
+
+.search {
+  display: flex;
+  justify-content: center;
+  margin-left: 5rem;
+}
+
+::placeholder {
+  background: url('../assets/search-solid.svg') no-repeat 5px center;
+  background-size: 14px;
+  padding-left: 25px;
+  color: #999;
+}
+
+
+.menu {
+  margin-left: 5rem;
+  margin-top: 0.5rem; 
+}
+
+
+.middlearea {
+  max-height: 200px !important;
+}
+
+
+.story img {
+  border: 2px solid #ff8a00;
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+}
+
+.story small {
+  margin-top: 5px;
+  text-align: center;
+}
+
+
+.card-header, .card-footer {
+  background-color: #fff;
+  border: none;
+}
+
+.actions {
+  border: none;
+}
+
+.comment-share {
+  text-align: right;
+  color: #0095f6;
+  cursor: pointer;
+}
+
+
+.fa-bookmark {
+  margin-left: 7rem;
+}
+
+
+.stickysidebar {
+  position: sticky;
+  top: 70px;
+}
+
+.rightpanel {
+  background-color: #fff;
+  border: none;
+  border-radius: 10px;
+}
+
+
+.text-end a, a {
+  text-decoration: none;
+  color: #0095f6;
+}
+
+a:hover {
+  text-decoration: underline;
+}
